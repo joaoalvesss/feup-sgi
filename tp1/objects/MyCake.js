@@ -39,9 +39,14 @@ class MyCake extends MyObject {
         plane2Mesh.position.set(0, 0, radius/2);
         plane2Mesh.rotation.y = - Math.PI / 2;
 
+        plane1Mesh.receiveShadow = true;
+        plane1Mesh.castShadow = true;
+
+        plane2Mesh.receiveShadow = true;
+        plane2Mesh.castShadow = true;
+
         cakeMesh.add(plane1Mesh);
         cakeMesh.add(plane2Mesh);
-
         this.add(cakeMesh);
     }
 }
